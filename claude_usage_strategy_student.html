@@ -1,0 +1,229 @@
+
+<style>
+  h2.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+  .section { margin: 0 0 2rem; }
+  .tag { display:inline-block; font-size:12px; padding:3px 10px; border-radius:20px; font-weight:500; margin-right:6px; }
+  .tag-purple { background:#EEEDFE; color:#3C3489; }
+  .tag-teal { background:#E1F5EE; color:#085041; }
+  .tag-amber { background:#FAEEDA; color:#633806; }
+  .tag-blue { background:#E6F1FB; color:#0C447C; }
+  .tag-coral { background:#FAECE7; color:#712B13; }
+  .model-card { background:var(--color-background-primary); border:0.5px solid var(--color-border-tertiary); border-radius:var(--border-radius-lg); padding:1rem 1.25rem; margin-bottom:12px; }
+  .model-card.featured { border:2px solid #378ADD; }
+  .model-title { font-size:15px; font-weight:500; color:var(--color-text-primary); margin:0 0 4px; }
+  .model-sub { font-size:13px; color:var(--color-text-secondary); margin:0 0 10px; }
+  .effort-row { display:grid; grid-template-columns:100px 1fr; gap:8px; align-items:start; padding:8px 0; border-bottom:0.5px solid var(--color-border-tertiary); }
+  .effort-row:last-child { border-bottom:none; }
+  .effort-label { font-size:13px; font-weight:500; color:var(--color-text-primary); }
+  .effort-desc { font-size:13px; color:var(--color-text-secondary); }
+  table.task-table { width:100%; border-collapse:collapse; font-size:13px; }
+  table.task-table th { text-align:left; padding:8px 10px; font-weight:500; font-size:12px; color:var(--color-text-secondary); border-bottom:0.5px solid var(--color-border-tertiary); }
+  table.task-table td { padding:8px 10px; border-bottom:0.5px solid var(--color-border-tertiary); color:var(--color-text-primary); vertical-align:top; }
+  table.task-table tr:last-child td { border-bottom:none; }
+  .mistake-item { display:flex; gap:10px; align-items:flex-start; padding:8px 0; border-bottom:0.5px solid var(--color-border-tertiary); }
+  .mistake-item:last-child { border-bottom:none; }
+  .mistake-icon { color:#D85A30; font-size:16px; margin-top:2px; flex-shrink:0; }
+  .final-box { background:#E6F1FB; border-radius:var(--border-radius-lg); padding:1.25rem; border:0.5px solid #85B7EB; }
+  .section-header { font-size:16px; font-weight:500; color:var(--color-text-primary); margin:0 0 12px; display:flex; align-items:center; gap:8px; }
+  .divider { border:none; border-top:0.5px solid var(--color-border-tertiary); margin:1.5rem 0; }
+  .badge-best { background:#E1F5EE; color:#085041; font-size:11px; padding:2px 8px; border-radius:20px; font-weight:500; }
+</style>
+
+<h2 class="sr-only">Your personalized Claude usage strategy as a student focused on research and learning.</h2>
+
+<div style="padding:1.5rem 0 0;">
+
+  <div class="section">
+    <div style="font-size:13px; color:var(--color-text-secondary); margin-bottom:6px;">Your profile</div>
+    <span class="tag tag-purple"><i class="ti ti-school" aria-hidden="true"></i> Student</span>
+    <span class="tag tag-teal"><i class="ti ti-search" aria-hidden="true"></i> Research & Learning</span>
+    <span class="tag tag-amber"><i class="ti ti-calendar" aria-hidden="true"></i> Occasional User</span>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-header"><i class="ti ti-sparkles" aria-hidden="true"></i> Recommended primary model</div>
+    <div class="model-card featured">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+        <div>
+          <div class="model-title">Claude Sonnet 4.6 ⭐</div>
+          <div class="model-sub">Your everyday workhorse for research and learning</div>
+        </div>
+        <span class="badge-best">Best fit</span>
+      </div>
+      <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;">
+        Sonnet hits the sweet spot for students — smart enough to explain complex topics deeply, fast enough for quick study sessions, and efficient with your limited usage time. You don't need Opus for most tasks, and Haiku may feel shallow for research.
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-header"><i class="ti ti-layout-grid" aria-hidden="true"></i> When to use each model</div>
+    <div class="model-card">
+      <div class="model-title" style="color:#3C3489;">Haiku 4.5 — Quick lookups</div>
+      <div class="model-sub">Use when speed matters and depth doesn't</div>
+      <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;">Definitions, date checks, quick factual answers, vocabulary help, simple grammar fixes, short summaries of things you already understand.</div>
+    </div>
+    <div class="model-card featured">
+      <div style="display:flex; justify-content:space-between;">
+        <div class="model-title" style="color:#185FA5;">Sonnet 4.6 — Core learning <span class="badge-best" style="margin-left:6px;">Primary</span></div>
+      </div>
+      <div class="model-sub">Use for 90% of your student tasks</div>
+      <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;">Essay drafting, topic explanations, concept breakdowns, research help, study guides, exam prep, literature reviews, brainstorming arguments.</div>
+    </div>
+    <div class="model-card">
+      <div class="model-title" style="color:#3B6D11;">Opus 4.6 — Deep dives</div>
+      <div class="model-sub">Reserve for high-stakes, complex work</div>
+      <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;">Dissertation planning, complex multi-source research synthesis, challenging academic arguments, nuanced philosophical or ethical analysis.</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-header"><i class="ti ti-adjustments" aria-hidden="true"></i> Recommended effort levels</div>
+    <div class="model-card">
+      <div class="effort-row">
+        <div class="effort-label">🟢 Low</div>
+        <div class="effort-desc">Definitions, quick facts, spelling/grammar checks, rephrasing a sentence.</div>
+      </div>
+      <div class="effort-row">
+        <div class="effort-label">🔵 Standard</div>
+        <div class="effort-desc">Most study tasks — essay outlines, topic summaries, concept explanations, practice questions. <strong>Use this 80% of the time.</strong></div>
+      </div>
+      <div class="effort-row">
+        <div class="effort-label">🟡 High</div>
+        <div class="effort-desc">Complex research synthesis, critical analysis of academic papers, crafting strong thesis arguments, multi-part study plans.</div>
+      </div>
+      <div class="effort-row">
+        <div class="effort-label">🔴 Max</div>
+        <div class="effort-desc">Only for major assignments — final thesis drafts, capstone projects, dissertation chapters, or cross-topic academic deep dives.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-header"><i class="ti ti-table" aria-hidden="true"></i> Your personalized workflow table</div>
+    <div class="model-card" style="padding:0; overflow:hidden;">
+      <table class="task-table">
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Best model</th>
+            <th>Effort</th>
+            <th>Reason</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Quick definition or fact check</td>
+            <td><span class="tag tag-blue">Haiku</span></td>
+            <td>Low</td>
+            <td>No depth needed</td>
+          </tr>
+          <tr>
+            <td>Understanding a lecture topic</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>Standard</td>
+            <td>Clear, detailed explanations</td>
+          </tr>
+          <tr>
+            <td>Essay outline / structure</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>Standard</td>
+            <td>Logical structure + clarity</td>
+          </tr>
+          <tr>
+            <td>Summarising a research paper</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>Standard</td>
+            <td>Good comprehension + brevity</td>
+          </tr>
+          <tr>
+            <td>Exam prep & practice questions</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>Standard</td>
+            <td>Balanced depth and speed</td>
+          </tr>
+          <tr>
+            <td>Comparing multiple theories</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>High</td>
+            <td>Nuanced reasoning needed</td>
+          </tr>
+          <tr>
+            <td>Critical analysis of sources</td>
+            <td><span class="tag tag-teal">Opus</span></td>
+            <td>High</td>
+            <td>Complex judgment required</td>
+          </tr>
+          <tr>
+            <td>Dissertation / thesis work</td>
+            <td><span class="tag tag-teal">Opus</span></td>
+            <td>Max</td>
+            <td>High stakes, deep synthesis</td>
+          </tr>
+          <tr>
+            <td>Proofreading short text</td>
+            <td><span class="tag tag-blue">Haiku</span></td>
+            <td>Low</td>
+            <td>Simple, fast task</td>
+          </tr>
+          <tr>
+            <td>Building a study plan</td>
+            <td><span class="tag tag-purple">Sonnet</span></td>
+            <td>Standard</td>
+            <td>Planning needs good reasoning</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-header"><i class="ti ti-alert-triangle" aria-hidden="true"></i> Biggest mistakes to avoid</div>
+    <div class="model-card">
+      <div class="mistake-item">
+        <i class="ti ti-circle-x mistake-icon" aria-hidden="true"></i>
+        <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;"><strong>Using Opus for everything</strong> — it's slower and overkill for daily studying. Save it for truly complex work.</div>
+      </div>
+      <div class="mistake-item">
+        <i class="ti ti-circle-x mistake-icon" aria-hidden="true"></i>
+        <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;"><strong>Accepting the first answer blindly</strong> — always ask Claude to explain its reasoning, especially for academic topics.</div>
+      </div>
+      <div class="mistake-item">
+        <i class="ti ti-circle-x mistake-icon" aria-hidden="true"></i>
+        <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;"><strong>Using Max effort for simple tasks</strong> — it wastes time and your usage quota with no benefit.</div>
+      </div>
+      <div class="mistake-item">
+        <i class="ti ti-circle-x mistake-icon" aria-hidden="true"></i>
+        <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;"><strong>Vague prompts like "explain economics"</strong> — always give context: your course level, what you already know, and what you're confused about.</div>
+      </div>
+      <div class="mistake-item">
+        <i class="ti ti-circle-x mistake-icon" aria-hidden="true"></i>
+        <div style="font-size:13px; color:var(--color-text-primary); line-height:1.7;"><strong>Not using follow-ups</strong> — Claude remembers your conversation. Ask "can you simplify that?" or "give me an example" freely.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="final-box">
+      <div style="font-size:15px; font-weight:500; color:#0C447C; margin-bottom:8px;"><i class="ti ti-trophy" aria-hidden="true"></i> Final recommendation</div>
+      <div style="font-size:13px; color:#0C447C; line-height:1.8;">
+        If you could only pick <strong>one model and one effort level</strong> for everything:<br><br>
+        👉 <strong>Claude Sonnet 4.6 + Standard effort</strong><br><br>
+        It covers 90% of student needs — deep enough for real learning, fast enough for daily use, and smart enough to handle research, essays, and complex topics. You'll only need to upgrade to Opus + High/Max for major academic milestones.
+      </div>
+    </div>
+  </div>
+
+</div>
